@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    color: navy;
+}
+
+body {
+    display: grid;
+    place-items: center;
+}
+
+div {
+    display: grid;
+    grid-template-columns:repeat(3, 8vw);
+    grid-template-rows:repeat(3, 8vw);
+}
+
+.sqr {
+    font-size: 2rem;
+    background-color: white;
+    transition: background-color 1s ease;
+}
+.sqr.O {
+    background-color: aqua;
+}
+.sqr.X {
+    background-color: salmon;
+}
+#clear {
+    margin-top: 40px;
+}
